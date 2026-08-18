@@ -1,0 +1,1078 @@
+{
+  "1": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {},
+    "cost": { "amount": 10, "currency": "coins" }
+  },
+  "2": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 1, "operation": "add" },
+      "fortune": { "value": 1, "operation": "add" },
+      "xp_yield": { "value": 1, "operation": "add" }
+    },
+    "cost": { "amount": 25, "currency": "coins" }
+  },
+  "3": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 2, "operation": "add" },
+      "fortune": { "value": 2, "operation": "add" },
+      "xp_yield": { "value": 2, "operation": "add" }
+    },
+    "cost": { "amount": 50, "currency": "coins" }
+  },
+  "4": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 3, "operation": "add" },
+      "fortune": { "value": 3, "operation": "add" },
+      "xp_yield": { "value": 3, "operation": "add" }
+    },
+    "cost": { "amount": 100, "currency": "coins" }
+  },
+  "5": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 4, "operation": "add" },
+      "fortune": { "value": 4, "operation": "add" },
+      "xp_yield": { "value": 4, "operation": "add" }
+    },
+    "cost": { "amount": 250, "currency": "coins" }
+  },
+  "6": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 5, "operation": "add" },
+      "fortune": { "value": 5, "operation": "add" },
+      "xp_yield": { "value": 5, "operation": "add" }
+    },
+    "cost": { "amount": 1E3, "currency": "coins" }
+  },
+  "7": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 6, "operation": "add" },
+      "fortune": { "value": 6, "operation": "add" },
+      "xp_yield": { "value": 6, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E3, "currency": "coins" }
+  },
+  "8": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 7, "operation": "add" },
+      "fortune": { "value": 7, "operation": "add" },
+      "xp_yield": { "value": 7, "operation": "add" }
+    },
+    "cost": { "amount": 5E3, "currency": "coins" }
+  },
+  "9": {
+    "rarity": "common",
+    "type": "leggings",
+    "material": "leather_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 8, "operation": "add" },
+      "fortune": { "value": 8, "operation": "add" },
+      "xp_yield": { "value": 8, "operation": "add" }
+    },
+    "cost": { "amount": 1E4, "currency": "coins" }
+  },
+  "10": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 20, "operation": "add" },
+      "xp_yield": { "value": 20, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E4, "currency": "coins" }
+  },
+  "11": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 22, "operation": "add" },
+      "xp_yield": { "value": 22, "operation": "add" }
+    },
+    "cost": { "amount": 1E5, "currency": "coins" }
+  },
+  "12": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 24, "operation": "add" },
+      "xp_yield": { "value": 24, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E5, "currency": "coins" }
+  },
+  "13": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 26, "operation": "add" },
+      "xp_yield": { "value": 26, "operation": "add" }
+    },
+    "cost": { "amount": 5E5, "currency": "coins" }
+  },
+  "14": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 28, "operation": "add" },
+      "xp_yield": { "value": 28, "operation": "add" }
+    },
+    "cost": { "amount": 1E6, "currency": "coins" }
+  },
+  "15": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 30, "operation": "add" },
+      "xp_yield": { "value": 30, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E6, "currency": "coins" }
+  },
+  "16": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 32, "operation": "add" },
+      "xp_yield": { "value": 32, "operation": "add" }
+    },
+    "cost": { "amount": 1E7, "currency": "coins" }
+  },
+  "17": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 34, "operation": "add" },
+      "xp_yield": { "value": 34, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E7, "currency": "coins" }
+  },
+  "18": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 36, "operation": "add" },
+      "xp_yield": { "value": 36, "operation": "add" }
+    },
+    "cost": { "amount": 5E7, "currency": "coins" }
+  },
+  "19": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "copper_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 38, "operation": "add" },
+      "xp_yield": { "value": 38, "operation": "add" }
+    },
+    "cost": { "amount": 1E8, "currency": "coins" }
+  },
+  "20": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 80, "operation": "add" },
+      "xp_yield": { "value": 80, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E8, "currency": "coins" }
+  },
+  "21": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 84, "operation": "add" },
+      "xp_yield": { "value": 84, "operation": "add" }
+    },
+    "cost": { "amount": 1E9, "currency": "coins" }
+  },
+  "22": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 88, "operation": "add" },
+      "xp_yield": { "value": 88, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E9, "currency": "coins" }
+  },
+  "23": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 92, "operation": "add" },
+      "xp_yield": { "value": 92, "operation": "add" }
+    },
+    "cost": { "amount": 5E9, "currency": "coins" }
+  },
+  "24": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 96, "operation": "add" },
+      "xp_yield": { "value": 96, "operation": "add" }
+    },
+    "cost": { "amount": 1E10, "currency": "coins" }
+  },
+  "25": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 100, "operation": "add" },
+      "xp_yield": { "value": 100, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E10, "currency": "coins" }
+  },
+  "26": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 104, "operation": "add" },
+      "xp_yield": { "value": 104, "operation": "add" }
+    },
+    "cost": { "amount": 1E11, "currency": "coins" }
+  },
+  "27": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 108, "operation": "add" },
+      "xp_yield": { "value": 108, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E11, "currency": "coins" }
+  },
+  "28": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 112, "operation": "add" },
+      "xp_yield": { "value": 112, "operation": "add" }
+    },
+    "cost": { "amount": 5E11, "currency": "coins" }
+  },
+  "29": {
+    "rarity": "uncommon",
+    "type": "leggings",
+    "material": "chainmail_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 116, "operation": "add" },
+      "xp_yield": { "value": 116, "operation": "add" }
+    },
+    "cost": { "amount": 1E12, "currency": "coins" }
+  },
+  "30": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 240, "operation": "add" },
+      "xp_yield": { "value": 240, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E12, "currency": "coins" }
+  },
+  "31": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 248, "operation": "add" },
+      "xp_yield": { "value": 248, "operation": "add" }
+    },
+    "cost": { "amount": 1E13, "currency": "coins" }
+  },
+  "32": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 256, "operation": "add" },
+      "xp_yield": { "value": 256, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E13, "currency": "coins" }
+  },
+  "33": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 264, "operation": "add" },
+      "xp_yield": { "value": 264, "operation": "add" }
+    },
+    "cost": { "amount": 5E13, "currency": "coins" }
+  },
+  "34": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 272, "operation": "add" },
+      "xp_yield": { "value": 272, "operation": "add" }
+    },
+    "cost": { "amount": 1E14, "currency": "coins" }
+  },
+  "35": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 280, "operation": "add" },
+      "xp_yield": { "value": 280, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E14, "currency": "coins" }
+  },
+  "36": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 288, "operation": "add" },
+      "xp_yield": { "value": 288, "operation": "add" }
+    },
+    "cost": { "amount": 1E15, "currency": "coins" }
+  },
+  "37": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 296, "operation": "add" },
+      "xp_yield": { "value": 296, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E15, "currency": "coins" }
+  },
+  "38": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 304, "operation": "add" },
+      "xp_yield": { "value": 304, "operation": "add" }
+    },
+    "cost": { "amount": 5E15, "currency": "coins" }
+  },
+  "39": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "iron_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 312, "operation": "add" },
+      "xp_yield": { "value": 312, "operation": "add" }
+    },
+    "cost": { "amount": 1E16, "currency": "coins" }
+  },
+  "40": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 640, "operation": "add" },
+      "xp_yield": { "value": 640, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E16, "currency": "coins" }
+  },
+  "41": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 656, "operation": "add" },
+      "xp_yield": { "value": 656, "operation": "add" }
+    },
+    "cost": { "amount": 1E17, "currency": "coins" }
+  },
+  "42": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 672, "operation": "add" },
+      "xp_yield": { "value": 672, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E17, "currency": "coins" }
+  },
+  "43": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 688, "operation": "add" },
+      "xp_yield": { "value": 688, "operation": "add" }
+    },
+    "cost": { "amount": 5E17, "currency": "coins" }
+  },
+  "44": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 704, "operation": "add" },
+      "xp_yield": { "value": 704, "operation": "add" }
+    },
+    "cost": { "amount": 1E18, "currency": "coins" }
+  },
+  "45": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 720, "operation": "add" },
+      "xp_yield": { "value": 720, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E18, "currency": "coins" }
+  },
+  "46": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 736, "operation": "add" },
+      "xp_yield": { "value": 736, "operation": "add" }
+    },
+    "cost": { "amount": 1E19, "currency": "coins" }
+  },
+  "47": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 752, "operation": "add" },
+      "xp_yield": { "value": 752, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E19, "currency": "coins" }
+  },
+  "48": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 768, "operation": "add" },
+      "xp_yield": { "value": 768, "operation": "add" }
+    },
+    "cost": { "amount": 5E19, "currency": "coins" }
+  },
+  "49": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "golden_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 784, "operation": "add" },
+      "xp_yield": { "value": 784, "operation": "add" }
+    },
+    "cost": { "amount": 1E20, "currency": "coins" }
+  },
+  "50": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1.6E3, "operation": "add" },
+      "xp_yield": { "value": 1.6E3, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E20, "currency": "coins" }
+  },
+  "51": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1632, "operation": "add" },
+      "xp_yield": { "value": 1632, "operation": "add" }
+    },
+    "cost": { "amount": 1E21, "currency": "coins" }
+  },
+  "52": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1664, "operation": "add" },
+      "xp_yield": { "value": 1664, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E21, "currency": "coins" }
+  },
+  "53": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1696, "operation": "add" },
+      "xp_yield": { "value": 1696, "operation": "add" }
+    },
+    "cost": { "amount": 5E21, "currency": "coins" }
+  },
+  "54": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1728, "operation": "add" },
+      "xp_yield": { "value": 1728, "operation": "add" }
+    },
+    "cost": { "amount": 1E21, "currency": "coins" }
+  },
+  "55": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1760, "operation": "add" },
+      "xp_yield": { "value": 1760, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E22, "currency": "coins" }
+  },
+  "56": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1792, "operation": "add" },
+      "xp_yield": { "value": 1792, "operation": "add" }
+    },
+    "cost": { "amount": 1E23, "currency": "coins" }
+  },
+  "57": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1824, "operation": "add" },
+      "xp_yield": { "value": 1824, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E23, "currency": "coins" }
+  },
+  "58": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1856, "operation": "add" },
+      "xp_yield": { "value": 1856, "operation": "add" }
+    },
+    "cost": { "amount": 5E23, "currency": "coins" }
+  },
+  "59": {
+    "rarity": "rare",
+    "type": "leggings",
+    "material": "diamond_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 1888, "operation": "add" },
+      "xp_yield": { "value": 1888, "operation": "add" }
+    },
+    "cost": { "amount": 1E24, "currency": "coins" }
+  },
+  "60": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 3840, "operation": "add" },
+      "xp_yield": { "value": 3840, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E24, "currency": "coins" }
+  },
+  "61": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 3904, "operation": "add" },
+      "xp_yield": { "value": 3904, "operation": "add" }
+    },
+    "cost": { "amount": 1E25, "currency": "coins" }
+  },
+  "62": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 3968, "operation": "add" },
+      "xp_yield": { "value": 3968, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E25, "currency": "coins" }
+  },
+  "63": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4032, "operation": "add" },
+      "xp_yield": { "value": 4032, "operation": "add" }
+    },
+    "cost": { "amount": 5E25, "currency": "coins" }
+  },
+  "64": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4096, "operation": "add" },
+      "xp_yield": { "value": 4096, "operation": "add" }
+    },
+    "cost": { "amount": 1E26, "currency": "coins" }
+  },
+  "65": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4160, "operation": "add" },
+      "xp_yield": { "value": 4160, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E26, "currency": "coins" }
+  },
+  "66": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4224, "operation": "add" },
+      "xp_yield": { "value": 4224, "operation": "add" }
+    },
+    "cost": { "amount": 1E27, "currency": "coins" }
+  },
+  "67": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4288, "operation": "add" },
+      "xp_yield": { "value": 4288, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E27, "currency": "coins" }
+  },
+  "68": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4352, "operation": "add" },
+      "xp_yield": { "value": 4352, "operation": "add" }
+    },
+    "cost": { "amount": 5E27, "currency": "coins" }
+  },
+  "69": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 4416, "operation": "add" },
+      "xp_yield": { "value": 4416, "operation": "add" }
+    },
+    "cost": { "amount": 1E28, "currency": "coins" }
+  },
+  "70": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 8960, "operation": "add" },
+      "xp_yield": { "value": 8960, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E28, "currency": "coins" }
+  },
+  "71": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9088, "operation": "add" },
+      "xp_yield": { "value": 9088, "operation": "add" }
+    },
+    "cost": { "amount": 1E29, "currency": "coins" }
+  },
+  "72": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9216, "operation": "add" },
+      "xp_yield": { "value": 9216, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E29, "currency": "coins" }
+  },
+  "73": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9344, "operation": "add" },
+      "xp_yield": { "value": 9344, "operation": "add" }
+    },
+    "cost": { "amount": 5E29, "currency": "coins" }
+  },
+  "74": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9472, "operation": "add" },
+      "xp_yield": { "value": 9472, "operation": "add" }
+    },
+    "cost": { "amount": 1E30, "currency": "coins" }
+  },
+  "75": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9600, "operation": "add" },
+      "xp_yield": { "value": 9600, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E30, "currency": "coins" }
+  },
+  "76": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9728, "operation": "add" },
+      "xp_yield": { "value": 9728, "operation": "add" }
+    },
+    "cost": { "amount": 1E31, "currency": "coins" }
+  },
+  "77": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9856, "operation": "add" },
+      "xp_yield": { "value": 9856, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E31, "currency": "coins" }
+  },
+  "78": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 9984, "operation": "add" },
+      "xp_yield": { "value": 9984, "operation": "add" }
+    },
+    "cost": { "amount": 5E31, "currency": "coins" }
+  },
+  "79": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 10112, "operation": "add" },
+      "xp_yield": { "value": 10112, "operation": "add" }
+    },
+    "cost": { "amount": 1E32, "currency": "coins" }
+  },
+  "80": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 20480, "operation": "add" },
+      "xp_yield": { "value": 20480, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E32, "currency": "coins" }
+  },
+  "81": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 20736, "operation": "add" },
+      "xp_yield": { "value": 20736, "operation": "add" }
+    },
+    "cost": { "amount": 1E29, "currency": "coins" }
+  },
+  "82": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 20992, "operation": "add" },
+      "xp_yield": { "value": 20992, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E29, "currency": "coins" }
+  },
+  "83": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 21248, "operation": "add" },
+      "xp_yield": { "value": 21248, "operation": "add" }
+    },
+    "cost": { "amount": 5E29, "currency": "coins" }
+  },
+  "84": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 21504, "operation": "add" },
+      "xp_yield": { "value": 21504, "operation": "add" }
+    },
+    "cost": { "amount": 1E30, "currency": "coins" }
+  },
+  "85": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 21760, "operation": "add" },
+      "xp_yield": { "value": 21760, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E30, "currency": "coins" }
+  },
+  "86": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 22016, "operation": "add" },
+      "xp_yield": { "value": 22016, "operation": "add" }
+    },
+    "cost": { "amount": 1E31, "currency": "coins" }
+  },
+  "87": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 22272, "operation": "add" },
+      "xp_yield": { "value": 22272, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E31, "currency": "coins" }
+  },
+  "88": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 22528, "operation": "add" },
+      "xp_yield": { "value": 22528, "operation": "add" }
+    },
+    "cost": { "amount": 5E31, "currency": "coins" }
+  },
+  "89": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 22784, "operation": "add" },
+      "xp_yield": { "value": 22784, "operation": "add" }
+    },
+    "cost": { "amount": 1E32, "currency": "coins" }
+  },
+  "90": {
+    "rarity": "epic",
+    "type": "leggings",
+    "material": "netherite_leggings",
+    "tiered": true,
+    "stats": {
+      "walk_speed": { "value": 10, "operation": "add" },
+      "fortune": { "value": 46080, "operation": "add" },
+      "xp_yield": { "value": 46080, "operation": "add" }
+    },
+    "cost": { "amount": 2.5E32, "currency": "coins" }
+  }
+}
