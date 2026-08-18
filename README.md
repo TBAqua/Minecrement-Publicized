@@ -1,2 +1,1 @@
-"# Minecrement-Publicized" 
-"# Minecrement-Publicized" 
+The public source code of the Minecrement Project.
